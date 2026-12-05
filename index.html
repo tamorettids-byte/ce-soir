@@ -14,18 +14,20 @@
 
 <style>
   /* Palette reprise de src/theme.ts — l'app et cette page doivent se ressembler.
-     crème #FFF8ED · encre #2B2140 · rose #FF5A8A · turquoise #3ECFB2 · mauve doux #8A7F9E */
+     gris clair #F2F3F5 (plus de crème depuis le 2026-12-05, comme l'app) · cartes blanches ·
+     encre #2B2140 · rose #FF5A8A · turquoise #3ECFB2 · mauve #6B6182 (foncé pour rester
+     lisible sur le gris, même raison que dans l'app) */
   :root {
-    --ground: #FFF8ED;
+    --ground: #F2F3F5;
     --surface: #FFFFFF;
     --ink: #2B2140;
-    --muted: #8A7F9E;
-    --faint: #B9B0CC;
+    --muted: #6B6182;
+    --faint: #A39AB8;
     --accent: #FF5A8A;
     --accent-soft: #FFE1EC;
     --teal: #3ECFB2;
     --teal-soft: #D9F5EE;
-    --rule: #EFE6DA;
+    --rule: #E1E3E9;
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
@@ -147,7 +149,7 @@
   }
   .tmdb { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 14px; }
   .tmdb svg { height: 13px; width: auto; flex: none; }
-  .date { color: var(--faint); font-size: 0.85rem; margin-top: 8px; }
+  .date { color: var(--muted); font-size: 0.85rem; margin-top: 8px; }
 </style>
 
 <div class="wrap">
